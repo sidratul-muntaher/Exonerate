@@ -9,14 +9,12 @@ build/
 *.log
 
 # Environment files
-.env
 
 # OS-specific files
 .DS_Store
 Thumbs.db
 
 # IDE and editor files
-.vscode/
 .idea/
 *.suo
 *.ntvs_analysis.dat
@@ -47,3 +45,4 @@ jest-test-results.json
 
 # Next.js
 .next/
+config.bat
